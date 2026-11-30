@@ -10,7 +10,15 @@ I mainly have experience in Python and Java
 
 ### Intresting Projects
 
-Field Rewind - A crop rotation recommender for farmers using historic weather and soil moisture data
+- Field Rewind - A crop rotation recommender for farmers using historic weather and soil moisture data
+- DescribeIt - A Chrome extension that allows users to read image descriptions aloud
+- SleepSmooth - A sleep monitor app that reviews overnight audio recordings to detect for sleep symptoms
+
+---
+
+## Hardware Project
+
+- ESP32 Vitamin Sorter - As part of my first hardware hackathon, I designed a vitamin sorter built on a color sensor and servo motors.
 
 
 <!--
