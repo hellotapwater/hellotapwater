@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hello there 👋
+
+I'm Justen, a Junior at Dougherty Valley High School in California
+
+I'm an aspiring computer engineer and have worked on a variety of projects such as different websites, hardware, and some video games
+
+I mainly have experience in Python and Java
 
 <!--
 **hellotapwater/hellotapwater** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
